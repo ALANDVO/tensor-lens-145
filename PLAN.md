@@ -48,13 +48,15 @@ Tests: `tests/extract_design_md_live_url_test.py`
 
 ### schema-defs — Add $defs to outputSchema in upload_design_md
 
-Status: planned
+Status: done
 
 Acceptance:
 - outputSchema references resolvable $defs
 - ScreenInstance schema defined within schema
 
 Implementation: `skills/upload-to-stitch/scripts/upload_to_stitch.py`
+
+Tests: `tests/schema_defs_test.py`
 
 ---
 

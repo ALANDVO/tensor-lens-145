@@ -56,7 +56,7 @@
     {
       "id": "schema-defs",
       "title": "Add $defs to outputSchema in upload_design_md",
-      "status": "planned",
+      "status": "done",
       "acceptance": [
         "outputSchema references resolvable $defs",
         "ScreenInstance schema defined within schema"
@@ -64,7 +64,9 @@
       "implementation": [
         "skills/upload-to-stitch/scripts/upload_to_stitch.py"
       ],
-      "tests": []
+      "tests": [
+        "tests/schema_defs_test.py"
+      ]
     }
   ]
 }

@@ -1,8 +1,14 @@
 # Changelog
 
+## 1.3.0 — work-in-progress checkpoint
+
+Partial code published for continued development. Known issues: STATUS.md.
+
 ## 1.2.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.
+
+- Added $defs to outputSchema in upload_design_md; ScreenInstance schema now resolvable within schema. Added `tests/schema_defs_test.py`.
 
 ## 1.1.0 — work-in-progress checkpoint
 

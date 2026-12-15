@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0 — work-in-progress checkpoint
+
+Partial code published for continued development. Known issues: STATUS.md.
+
+## 1.3.1 — incremental checkpoint
+
+- Added URL format validation to `skills/extract-design-md/scripts/extract_from_url.py`: URLs must now start with `http://` or `https://`. Invalid URLs receive a clear error message instead of a cryptic API failure.
+
 ## 1.3.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.

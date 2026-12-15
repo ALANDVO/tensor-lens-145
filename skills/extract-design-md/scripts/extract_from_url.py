@@ -51,6 +51,13 @@ def extract_from_url(url: str, api_key: str = None) -> dict:
     if not url:
         raise ValueError("URL is required")
 
+    # Validate URL format - must start with http:// or https://
+    if not url.startswith(('http://', 'https://')):
+        raise ValueError(
+            f"URL must start with 'http://' or 'https://'. "
+            f"Received: {url}"
+        )
+
     # Firecrawl API endpoint for scraping with branding and screenshot formats
     api_url = "https://api.firecrawl.dev/v2/scrape"
 

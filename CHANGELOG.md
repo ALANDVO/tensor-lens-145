@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.0 — work-in-progress checkpoint
+
+Partial code published for continued development. Known issues: STATUS.md.
+
+## 1.4.1 — incremental checkpoint
+
+- Updated STATUS.md to accurately reflect that all 4 planned features are complete and all 9 tests pass
+- Resolved misleading "No configured provider completed this phase (exit 1)" status message
+
 ## 1.4.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.

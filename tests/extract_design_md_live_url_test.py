@@ -95,5 +95,20 @@ class TestExtractFromURLScriptStructure(unittest.TestCase):
         self.assertIsNotNone(result["screenshot"])
 
 
+
+    @patch('requests.post')
+    def test_extract_from_url_invalid_url(self, mock_post):
+        """Test extract_from_url raises ValueError for invalid URLs."""
+        import extract_from_url
+
+        # Invalid URL - should raise ValueError (no http:// or https:// prefix)
+        with self.assertRaises(ValueError):
+            extract_from_url.extract_from_url("not-a-valid-url", "test-key")
+
+        # Empty URL - should raise ValueError
+        with self.assertRaises(ValueError):
+            extract_from_url.extract_from_url("", "test-key")
+
+
 if __name__ == '__main__':
     unittest.main()
